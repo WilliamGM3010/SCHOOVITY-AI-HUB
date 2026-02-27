@@ -1,0 +1,8 @@
+{
+  "name": "School AI-Hub",
+  "description": "Hệ sinh thái chuyển đổi số cho phong trào Thanh niên tình nguyện TP.HCM với Cây năng lực 3D và Token Economy.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
